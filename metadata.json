@@ -1,0 +1,5 @@
+{
+  "name": "React Attendance Tracker",
+  "description": "A progressive web app to track daily attendance, manage leaves, and view history. All data is stored locally on your device, ensuring privacy and offline functionality.",
+  "requestFramePermissions": []
+}
